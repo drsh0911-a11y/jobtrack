@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7fb; color: #1c2333; }
+.container { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { color: #1f3864; margin: 0 0 16px; }
+.card { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 1px 3px #0001; margin-bottom: 16px; }
+.auth { max-width: 360px; margin: 40px auto; display: flex; flex-direction: column; gap: 10px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.grid textarea, .grid .row, .grid .error { grid-column: 1 / -1; }
+input, select, textarea { padding: 8px 10px; border: 1px solid #cdd3e0; border-radius: 6px; font: inherit; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #1f3864; color: #fff; cursor: pointer; font: inherit; }
+button:disabled { opacity: .4; cursor: default; }
+button.link { background: none; color: #1f3864; padding: 4px 6px; }
+button.danger { color: #b42318; }
+.error { color: #b42318; margin: 0; }
+.stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+.stat { background: #fff; border-radius: 8px; padding: 10px 14px; min-width: 90px; text-align: center; box-shadow: 0 1px 3px #0001; }
+.stat b { display: block; font-size: 20px; }
+.stat span { font-size: 12px; color: #667; text-transform: capitalize; }
+.toolbar { display: flex; gap: 10px; margin-bottom: 12px; }
+.toolbar input { flex: 1; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #eef0f5; }
+th { background: #eef2fa; font-size: 13px; }
+td small { color: #778; }
+.empty { text-align: center; color: #889; }
+.actions { white-space: nowrap; }
+.pill { border: 0; border-radius: 12px; padding: 4px 8px; font-size: 13px; }
+.wishlist { background: #eef0f5; } .applied { background: #e0ebff; } .interview { background: #fff3d6; }
+.offer { background: #dcf5e4; } .rejected { background: #fde2e0; }
+.pager { display: flex; gap: 12px; justify-content: center; align-items: center; margin-top: 12px; }
